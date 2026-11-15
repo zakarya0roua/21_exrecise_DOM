@@ -8,8 +8,8 @@ ajouter.addEventListener("click", () => {
     console.log(li)
     li.textContent = `Note n° ${X}`
     li.classList.add("p-2", "bg-yellow-100", "rounded")
-    notes.appendChild(li) // katzid hya f lkhr 
-    // notes.append(li)  // katzid hya f lwl
+    notes.appendChild(li) // kat9bl 3a element wahd o makat9blx text
+    // notes.append(li)  // kat9bl bzaf element et hta text
     console.log(li)
 
 })
